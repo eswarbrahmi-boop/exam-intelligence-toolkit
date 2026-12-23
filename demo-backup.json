@@ -1,0 +1,13 @@
+{
+  "questions": [
+    {"q":"Original example: distinguish an elected office from an appointed office.","subject":"Polity","year":"Demo","source":"Original illustrative exercise","result":"Correct"},
+    {"q":"Original example: compare fiscal revenue and borrowing.","subject":"Economy","year":"Demo","source":"Original illustrative exercise","result":"Wrong"},
+    {"q":"Original example: distinguish weather from climate.","subject":"Geography","year":"Demo","source":"Original illustrative exercise","result":"Skipped"}
+  ],
+  "reviews": [
+    {"topic":"Original example: compare simple and compound interest","date":"2027-01-01","done":false}
+  ],
+  "forecasts": [
+    {"target":"Original example: distinguish a stock from a flow variable.","evidence":"Demonstration only","exam":"Practice set","recorded":"2026-12-23T00:00:00.000Z","outcome":"Pending"}
+  ]
+}
